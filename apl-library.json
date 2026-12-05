@@ -1,0 +1,20 @@
+{
+  "name": "marshmallow_polyfield",
+  "package": "marshmallow-polyfield",
+  "version": "1.0.0",
+  "title": "مكتبة marshmallow_polyfield — مكتبة marshmallow_polyfield للغة APL للغة APL",
+  "description": "مكتبة marshmallow_polyfield للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_polyfield.",
+  "entry": "marshmallow_polyfield_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "marshmallow-polyfield"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "marshmallow_polyfield"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-marshmallow_polyfield"
+}
